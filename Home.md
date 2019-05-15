@@ -7,6 +7,7 @@ Por Juan J. Gómez
 
 * [El proyecto](#)
 * [Control de Versiones](./vcs.md)
+* [Symfony](./symfony.md)
 
 
 ### El proyecto
